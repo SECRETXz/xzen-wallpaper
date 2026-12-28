@@ -8,6 +8,8 @@
 
 **INSTAGRM OFFICIAL** : https://www.instagram.com/xzen.studio
 
+คำเตือน: XZEN Wallpaper จาก XZEN STUDIO / SECRETXz แจกให้ใช้งานฟรี 100% ไม่มีค่าใช้จ่ายใดๆ ทั้งสิ้น หากพบเห็นการนำไปขายต่อหรือเรียกเก็บเงิน ถือเป็นการละเมิดลิขสิทธิ์และหลอกลวง
+
 โปรแกรมพื้นหลังเคลื่อนไหวสำหรับ Windows 10/11 ใช้ฟรี ไม่มีโฆษณา (ต้องหาวิดีโอหรือ GIF มาใส่เอง)
 
 Live wallpaper for Windows 10/11. Free, no ads. Bring your own videos or GIFs.
