@@ -6,7 +6,7 @@
 
 #XZEN Official & SECRETXz Official
 
-[INSTAGRM OFFICIAL] : https://www.instagram.com/xzen.studio?cnvx=MTZ2dzJxdDc5cWtveA%3D%3D&utm_source=qr
+**INSTAGRM OFFICIAL** : https://www.instagram.com/xzen.studio
 
 โปรแกรมพื้นหลังเคลื่อนไหวสำหรับ Windows 10/11 ใช้ฟรี ไม่มีโฆษณา (ต้องหาวิดีโอหรือ GIF มาใส่เอง)
 
