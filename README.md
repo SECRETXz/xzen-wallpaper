@@ -6,7 +6,7 @@
 
 #XZEN Official & SECRETXz Official
 
-**INSTAGRM OFFICIAL** : https://www.instagram.com/xzen.studio
+**INSTAGRAM OFFICIAL** : https://www.instagram.com/xzen.studio
 
 คำเตือน: XZEN Wallpaper จาก XZEN STUDIO / SECRETXz แจกให้ใช้งานฟรี 100% ไม่มีค่าใช้จ่ายใดๆ ทั้งสิ้น หากพบเห็นการนำไปขายต่อหรือเรียกเก็บเงิน ถือเป็นการละเมิดลิขสิทธิ์และหลอกลวง
 
