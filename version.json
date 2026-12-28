@@ -1,12 +1,8 @@
 {
-  "version": "3.9.2.0",
+  "version": "3.9.7.1",
   "url": "https://github.com/SECRETXz/xzen-wallpaper/releases/latest",
   "notes": {
-    "th": [
-      "เวอร์ชันแรกที่เปิดให้ดาวน์โหลด"
-    ],
-    "en": [
-      "First public release"
-    ]
+    "th": ["แก้ไขบั๊ก", "ปรับปรุงไอคอน", "เพิ่มระบบเปิด/ปิดการเคลื่อนไหวเมื่อเปิดหน้าต่างอื่น"],
+    "en": ["Bug fixes", "Updated icons", "Added a toggle for motion when other windows are open"]
   }
 }
