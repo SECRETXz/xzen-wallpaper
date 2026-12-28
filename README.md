@@ -10,7 +10,7 @@
 
 Live wallpaper for Windows 10/11. Free, no ads. Bring your own videos or GIFs.
 
-**[ดาวน์โหลดเวอรืชั่นล่าสุดที่นี่ / Download](https://github.com/SECRETXz/xzen-wallpaper/releases/latest)**
+**[ดาวน์โหลดเวอร์ชั่นล่าสุดที่นี่ /Download the latest version here](https://github.com/SECRETXz/xzen-wallpaper/releases/latest)**
 
 ถ้า Windows ขึ้นเตือน ให้กด More info แล้วกด Run anyway
 If Windows shows a warning, click More info, then Run anyway.
